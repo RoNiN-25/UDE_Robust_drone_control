@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+
+<launch>
+
+    <node pkg="pluto_controller" name="outer_loop" type="outer_loop_controller.py" />
+    <node pkg="pluto_controller" name="inner_loop" type="inner_loop_controller.py" />
+    <node pkg="pluto_controller" name="main" type="main.py" />
+
+</launch>
